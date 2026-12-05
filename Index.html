@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>Dream Aerospace – Email Signature Builder | Hosted assets</title>
+
+<!-- =====================================================================
+  STEP 1 · COLOURS  (edit here, save, reload)
+  ===================================================================== -->
+<style id="brand-variables">
+:root {
+  --ink:    #27549B;   /* name, buttons, button text, website link */
+  --text:   #1B2B48;   /* job title, phone, email, location */
+  --muted:  #596983;   /* grey caps link row */
+  --font:   Arial,Helvetica,sans-serif;
+}
+/* Hosted icons and logo retain their own colour (navy). */
+</style>
+
+<!-- =====================================================================
+  STEP 2 · COMPANY SETTINGS  (edit here, save, reload)
+  Everything below is shared by the whole team. Personal details
+  (name, title, phone, email) are typed into the form on the page.
+  ===================================================================== -->
+<script>
+const SETTINGS = {
+
+  // Public, direct HTTPS PNG URLs. Keep filenames stable for future updates.
+  // For a hosting migration, update the explicit URLs below as well as this base.
+  imageBase: "https://raw.githubusercontent.com/thisisanash/Dream-Aerospace/refs/heads/main/",
+
+  // Exact public URLs supplied for the nine signature assets.
+  imageUrls: {
+    "logo-navy.png": "https://raw.githubusercontent.com/thisisanash/Dream-Aerospace/refs/heads/main/logo-navy.png",
+    "banner.png": "https://raw.githubusercontent.com/thisisanash/Dream-Aerospace/refs/heads/main/banner.png",
+    "icons/instagram.png": "https://raw.githubusercontent.com/thisisanash/Dream-Aerospace/refs/heads/main/icons/instagram.png",
+    "icons/linkedin.png": "https://raw.githubusercontent.com/thisisanash/Dream-Aerospace/refs/heads/main/icons/linkedin.png",
+    "icons/mail.png": "https://raw.githubusercontent.com/thisisanash/Dream-Aerospace/refs/heads/main/icons/mail.png",
+    "icons/phone.png": "https://raw.githubusercontent.com/thisisanash/Dream-Aerospace/refs/heads/main/icons/phone.png",
+    "icons/x.png": "https://raw.githubusercontent.com/thisisanash/Dream-Aerospace/refs/heads/main/icons/x.png",
+    "icons/youtube.png": "https://raw.githubusercontent.com/thisisanash/Dream-Aerospace/refs/heads/main/icons/youtube.png",
+    "icons/pin.png": "https://raw.githubusercontent.com/thisisanash/Dream-Aerospace/refs/heads/main/icons/pin.png"
+  },
+
+  logo:    { file: "logo-navy.png", width: 150, height: 31, url: "https://www.dreamaerospace.in" },
+
+  location: "Chennai, Tamil Nadu, India",
+  website:  { label: "www.dreamaerospace.in", url: "https://www.dreamaerospace.in" },
+
+  // Social icons (icons: linkedin, x, instagram, youtube). Delete a line to remove it.
+  socials: [
+    { icon: "linkedin",  url: "https://www.linkedin.com/company/dream-aerospace" },
+    { icon: "x",         url: "https://x.com/DREAM_Aerospace" },
+    { icon: "instagram", url: "https://www.instagram.com/dream_aerospace" },
+    { icon: "youtube",   url: "https://www.youtube.com/@dreamaerospace" }
+  ],
+
+  // Grey caps link row (like the product / company row in the reference).
+  links: [
+    { label: "ATOM",     url: "https://www.dreamaerospace.in" },
+    { label: "MOLECULE", url: "https://www.dreamaerospace.in" },
+    { label: "CUBEHOOD", url: "https://www.dreamaerospace.in" },
+    { label: "PRISM",    url: "https://www.dreamaerospace.in" }
+  ],
+
+  // Two outline buttons. Change the text and the link.
+  buttons: [
+    { label: "View products",     url: "https://www.dreamaerospace.in" },
+    { label: "Company brochure",  url: "https://www.dreamaerospace.in" }
+  ],
+
+  // Bottom banner image. Replace banner.png in the repository (same file name).
+  banner: { file: "banner.png", width: 600, height: 150,
+            alt: "Dream Aerospace", url: "https://www.dreamaerospace.in" },
+
+  // What to show by default (can also be switched on the page).
+  show: { icons: true, socials: true, links: true, buttons: true, banner: true },
+
+  // Default personal details (can be typed over on the page).
+  person: { name: "Sneha Pandey", title: "HR & Admin Manager",
+            phone: "+91 89537 68840", phone2: "", email: "admin@dreamaerospace.in" }
+};
+</script>
+
+<style>
+*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:#f4f5f8;margin:0;padding:32px 20px;color:#0E2F56}
+.wrap{max-width:980px;margin:0 auto}
+h1{font-size:18px;margin:0 0 4px}
+p.note{font-size:13px;color:#5b6478;line-height:1.5;margin:0 0 22px}
+.grid{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap}
+.panel{background:#fff;border:1px solid #dfe2ea;padding:20px}
+.form{width:270px}
+.form h2{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#6b7387;margin:0 0 12px}
+.form label{display:block;font-size:12px;color:#5b6478;margin:10px 0 4px}
+.form input[type=text]{width:100%;font:inherit;font-size:14px;padding:8px 10px;border:1px solid #c9d0de;color:#0E2F56}
+.form .chk{display:flex;align-items:center;gap:8px;font-size:13px;color:#0E2F56;margin:8px 0}
+.form hr{border:0;border-top:1px solid #e3e7ef;margin:16px 0 4px}
+.stage{flex:1;min-width:640px}
+#preview{overflow-x:auto;padding:8px 4px 4px 4px}
+.btns{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button{background:#0E2F56;color:#fff;border:0;padding:11px 18px;font-size:14px;cursor:pointer}
+button.alt{background:#fff;color:#0E2F56;border:1.5px solid #0E2F56}
+.msg{font-size:13px;color:#2e7d4f}
+button:disabled{opacity:.45;cursor:not-allowed}
+.status{font-size:12px;color:#5b6478;margin-top:10px;line-height:1.5}
+.details{margin-top:18px;font-size:13px;color:#5b6478}
+.details summary{cursor:pointer;color:#0E2F56;font-weight:bold}
+#paste-test{min-height:80px;max-width:100%;overflow:auto;padding:12px;border:1px dashed #c9d0de;background:white;color:#0E2F56;margin-top:10px}
+#paste-test:empty:before{content:"Paste your copied signature here…";color:#788396;pointer-events:none}
+#paste-result{margin-top:8px;line-height:1.5}
+.warn{margin-top:12px;font-size:13px;line-height:1.5;color:#b42318;font-weight:bold}
+
+.credit{margin-top:32px;padding:18px 0 4px;border-top:1px solid #dfe2ea;text-align:center;font-size:12px;line-height:1.6;color:#596983}
+.credit a{color:#27549B;font-weight:bold;text-decoration:none}
+.credit a:hover,.credit a:focus-visible{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Dream Aerospace – Email Signature Builder</h1>
+  <p class="note">Type your details on the left, check the preview, then press <b>Copy signature</b> and paste into Outlook or Gmail’s signature editor. Images are hosted online; no local assets folder is needed. Use normal paste (Ctrl+V / Cmd+V), not paste as plain text. Colours and company settings are at the top of this file.</p>
+
+  <div class="grid">
+    <div class="panel form">
+      <h2>Your details</h2>
+      <label for="f-name">Name</label><input type="text" id="f-name">
+      <label for="f-title">Job title</label><input type="text" id="f-title">
+      <label for="f-phone">Phone</label><input type="text" id="f-phone">
+      <label for="f-phone2">Second phone (optional)</label><input type="text" id="f-phone2">
+      <label for="f-email">Email</label><input type="text" id="f-email">
+      <hr>
+      <h2 style="margin-top:14px">Show</h2>
+      <label class="chk"><input type="checkbox" id="s-icons"> Contact icons</label>
+      <label class="chk"><input type="checkbox" id="s-socials"> Social icons</label>
+      <label class="chk"><input type="checkbox" id="s-links"> Product link row</label>
+      <label class="chk"><input type="checkbox" id="s-buttons"> Buttons</label>
+      <label class="chk"><input type="checkbox" id="s-banner"> Banner image</label>
+    </div>
+
+    <div class="stage">
+      <div class="panel"><div id="preview"></div></div>
+      <div class="btns">
+        <button id="copy-rich" onclick="copySignature()" disabled>Copy signature</button>
+        <button class="alt" id="select-rich" onclick="selectSignature()" disabled>Select signature</button>
+        <button class="alt" onclick="copyCode()">Copy HTML code</button>
+        <span class="msg" id="msg" role="status" aria-live="polite"></span>
+      </div>
+      <div class="status" id="image-status" role="status"></div>
+      <div class="warn" id="warn" role="alert"></div>
+      <details class="details">
+        <summary>Test rich-text copy and paste</summary>
+        <p>Click Copy signature, then click inside the test box and press Ctrl+V / Cmd+V. This checks the browser clipboard, not Outlook's own image handling.</p>
+        <div id="paste-test" contenteditable="true" role="textbox" aria-label="Rich text paste test"></div>
+        <div id="paste-result" role="status"></div>
+        <button class="alt" style="margin-top:10px" onclick="clearPasteTest()">Clear test</button>
+      </details>
+    </div>
+  </div>
+  <footer class="credit">Designed &amp; developed by <a href="https://www.behance.net/thisisanash" target="_blank" rel="noopener noreferrer">Anash</a></footer>
+</div>
+
+<script>
+var $=function(i){return document.getElementById(i);};
+function css(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim();}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+function tel(s){return 'tel:'+String(s).replace(/[^\d+]/g,'');}
+// Always use absolute, direct HTTPS image addresses in the copied HTML.
+function img(file,w,h,alt,extra){var src=SETTINGS.imageUrls[file] || (SETTINGS.imageBase+file);return '<img src="'+esc(src)+'" alt="'+esc(alt||'')+'" width="'+w+'" height="'+h+'" style="display:block;width:'+w+'px;height:'+h+'px;border:0;'+(extra||'')+'">';}
+function buildSignature(P,show){
+  var ink=css('--ink'),text=css('--text'),muted=css('--muted'),font=css('--font');
+  var F='font-family:'+font+';mso-line-height-rule:exactly;';
+  var rows=[];
+  function row(pad,inner){rows.push('<tr><td style="padding:'+pad+';">'+inner+'</td></tr>');}
+  // icon + text line
+  function line(icon,html){
+    var i=show.icons?'<td width="26" valign="middle" style="width:26px;padding:0 0 6px 0;">'+img('icons/'+icon+'.png',16,16,'')+'</td>':'';
+    return '<tr>'+i+'<td valign="middle" style="padding:0 0 6px 0;'+F+'font-size:13px;line-height:18px;color:'+text+';">'+html+'</td></tr>';
+  }
+
+  // logo
+  var L=SETTINGS.logo;
+  row('0 0 22px 0','<a href="'+L.url+'">'+img(L.file,L.width,L.height,'Dream Aerospace')+'</a>');
+  // name + title
+  row('0','<div style="'+F+'font-size:16px;line-height:22px;font-weight:bold;color:'+ink+';">'+esc(P.name)+'</div>');
+  row('0 0 12px 0','<div style="'+F+'font-size:13px;line-height:20px;color:'+text+';">'+esc(P.title)+'</div>');
+  // contact lines
+  var ph='<a href="'+tel(P.phone)+'" style="color:'+text+';text-decoration:none;">'+esc(P.phone)+'</a>';
+  if(P.phone2)ph+=' &nbsp;|&nbsp; <a href="'+tel(P.phone2)+'" style="color:'+text+';text-decoration:none;">'+esc(P.phone2)+'</a>';
+  var contact='<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">';
+  contact+=line('phone',ph);
+  contact+=line('mail','<a href="mailto:'+esc(P.email)+'" style="color:'+text+';text-decoration:none;">'+esc(P.email)+'</a>');
+  contact+=line('pin',esc(SETTINGS.location));
+  contact+='</table>';
+  row('0',contact);
+  // website
+  row('4px 0 0 0','<a href="'+SETTINGS.website.url+'" style="'+F+'font-size:13px;line-height:20px;font-weight:bold;color:'+ink+';text-decoration:none;">'+esc(SETTINGS.website.label)+'</a>');
+  // social icons
+  if(show.socials&&SETTINGS.socials.length){
+    var s='<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;"><tr>';
+    SETTINGS.socials.forEach(function(x){s+='<td style="padding:0 18px 0 0;"><a href="'+x.url+'">'+img('icons/'+x.icon+'.png',22,22,x.icon)+'</a></td>';});
+    row('16px 0 0 0',s+'</tr></table>');
+  }
+  // grey caps link row
+  if(show.links&&SETTINGS.links.length){
+    var l='<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;"><tr>';
+    SETTINGS.links.forEach(function(x){l+='<td style="padding:0 22px 0 0;'+F+'font-size:11px;line-height:16px;letter-spacing:1px;"><a href="'+x.url+'" style="color:'+muted+';text-decoration:none;">'+esc(x.label.toUpperCase())+'</a></td>';});
+    row('16px 0 0 0',l+'</tr></table>');
+  }
+  // square outline buttons
+  if(show.buttons&&SETTINGS.buttons.length){
+    var b='<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;"><tr>';
+    SETTINGS.buttons.forEach(function(x,i){
+      if(i)b+='<td width="12" style="width:12px;font-size:1px;line-height:1px;">&nbsp;</td>';
+      b+='<td style="border:2px solid '+ink+';padding:10px 20px;'+F+'font-size:12px;line-height:16px;letter-spacing:.5px;"><a href="'+x.url+'" style="color:'+ink+';text-decoration:none;">'+esc(x.label.toUpperCase())+'</a></td>';
+    });
+    row('18px 0 0 0',b+'</tr></table>');
+  }
+  // banner image
+  if(show.banner){
+    var B=SETTINGS.banner;
+    row('20px 0 0 0','<a href="'+B.url+'">'+img(B.file,B.width,B.height,B.alt)+'</a>');
+  }
+  return '<table cellpadding="0" cellspacing="0" border="0" width="600" style="border-collapse:collapse;width:600px;"><tbody>'+rows.join('')+'</tbody></table>';
+}
+
+var FIELDS={name:'f-name',title:'f-title',phone:'f-phone',phone2:'f-phone2',email:'f-email'};
+var SHOWS={icons:'s-icons',socials:'s-socials',links:'s-links',buttons:'s-buttons',banner:'s-banner'};
+function state(){
+  var P={},S={};
+  for(var k in FIELDS)P[k]=$(FIELDS[k]).value.trim();
+  for(var j in SHOWS)S[j]=$(SHOWS[j]).checked;
+  return {P:P,S:S};
+}
+var imageCheck=0;
+function checkImages(){
+  var version=++imageCheck;
+  var imgs=Array.from($('preview').querySelectorAll('img'));
+  function report(){
+    if(version!==imageCheck)return;
+    var failed=imgs.filter(function(i){return i.complete&&i.naturalWidth===0;});
+    var loaded=imgs.filter(function(i){return i.complete&&i.naturalWidth>0;}).length;
+    var pending=imgs.length-loaded-failed.length;
+    $('image-status').textContent=loaded+' of '+imgs.length+' hosted images loaded'+(pending?' · loading…':'.');
+    $('warn').textContent=failed.length?'Could not load: '+failed.map(function(i){return i.getAttribute('src').split('/').pop();}).join(', ')+'. Check the public image URLs before copying.':(pending?'Waiting for the hosted images to load.':'');
+    $('copy-rich').disabled=$('select-rich').disabled=!!(pending||failed.length);
+  }
+  imgs.forEach(function(i){i.addEventListener('error',report);i.addEventListener('load',report);});
+  report();setTimeout(report,3000);
+}
+function render(){var s=state();$('preview').innerHTML=buildSignature(s.P,s.S);say('');checkImages();}
+(function init(){
+  for(var k in FIELDS){$(FIELDS[k]).value=SETTINGS.person[k]||'';$(FIELDS[k]).addEventListener('input',render);}
+  for(var j in SHOWS){$(SHOWS[j]).checked=!!SETTINGS.show[j];$(SHOWS[j]).addEventListener('change',render);}
+  render();
+})();
+
+function say(t){$('msg').textContent=t;}
+function selectPreview(){
+  var range=document.createRange();range.selectNodeContents($('preview'));
+  var sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);
+}
+function selectSignature(){
+  selectPreview();say('Selected. Press Ctrl+C / Cmd+C, then paste normally in your email signature editor.');
+}
+function signaturePayload(){
+  var s=state();
+  var plain=[s.P.name,s.P.title,[s.P.phone,s.P.phone2].filter(Boolean).join(' | '),s.P.email,SETTINGS.location,SETTINGS.website.label];
+  if(s.S.links)plain.push(SETTINGS.links.map(function(x){return x.label;}).join(' | '));
+  return {html:$('preview').innerHTML,plain:plain.filter(Boolean).join('\n')};
+}
+// Compatibility fallback explicitly supplies text/html to the native copy event.
+function legacyRichCopy(payload){
+  var wrote=false, ok=false;
+  function onCopy(e){
+    if(!e.clipboardData)return;
+    e.clipboardData.setData('text/html',payload.html);
+    e.clipboardData.setData('text/plain',payload.plain);
+    e.preventDefault();wrote=true;
+  }
+  document.addEventListener('copy',onCopy);
+  try{selectPreview();ok=document.execCommand('copy');}catch(e){}
+  finally{document.removeEventListener('copy',onCopy);}
+  if(ok&&wrote)window.getSelection().removeAllRanges();
+  return ok&&wrote;
+}
+async function copySignature(){
+  var payload=signaturePayload();
+  if(navigator.clipboard&&navigator.clipboard.write&&typeof ClipboardItem!=='undefined'){
+    try{
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html':new Blob([payload.html],{type:'text/html'}),
+        'text/plain':new Blob([payload.plain],{type:'text/plain'})
+      })]);
+      say('Rich HTML copied. Paste normally into Outlook or Gmail.');return;
+    }catch(e){console.warn('Modern clipboard unavailable; trying compatibility mode.',e);}
+  }
+  if(legacyRichCopy(payload))say('Rich HTML copied (compatibility mode). Paste normally into your signature editor.');
+  else selectSignature();
+}
+// Browser-side diagnostic: inspect the actual incoming clipboard formats.
+$('paste-test').addEventListener('paste',function(e){
+  var d=e.clipboardData;
+  if(!d)return;
+  var html=d.getData('text/html');
+  var doc=new DOMParser().parseFromString(html,'text/html');
+  var imgs=Array.from(doc.querySelectorAll('img'));
+  var hosted=imgs.filter(function(i){return Object.values(SETTINGS.imageUrls).includes(i.getAttribute('src'));}).length;
+  var expectedUrls=Array.from($('preview').querySelectorAll('img')).map(function(i){return i.getAttribute('src');}).sort();
+  var actualUrls=imgs.map(function(i){return i.getAttribute('src');}).sort();
+  var exact=JSON.stringify(expectedUrls)===JSON.stringify(actualUrls);
+  $('paste-result').textContent=html?'HTML clipboard received · '+imgs.length+' image tags · '+hosted+' GitHub-hosted image URLs'+(exact?' · all expected image URLs preserved.':' · differs from current preview.'):'Plain text only received. Try Copy signature or Select signature with normal copy and paste.';
+});
+function clearPasteTest(){$('paste-test').innerHTML='';$('paste-result').textContent='';}
+function copyCode(){
+  var s=state(),code=buildSignature(s.P,s.S);
+  function fallback(){var t=document.createElement('textarea');t.value=code;document.body.appendChild(t);t.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(t);say(ok?'HTML source copied (not a formatted signature).':'Copy failed.');}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(function(){say('HTML source copied (not a formatted signature).');},fallback);}else{fallback();}
+}
+</script>
+</body>
+</html>
